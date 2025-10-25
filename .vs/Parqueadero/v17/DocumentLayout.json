@@ -1,0 +1,253 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Models\\Recibo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\Recibo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Views\\Factura\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Views\\Factura\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Views\\Descuentos\\Crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Views\\Descuentos\\Crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Requests\\CobroRequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Requests\\CobroRequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Models\\Cobro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\Cobro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Controllers\\Api\\FacturaApiController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\Api\\FacturaApiController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Controllers\\FacturaController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\FacturaController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Observers\\FacturaObserver\\FacturaNotifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Observers\\FacturaObserver\\FacturaNotifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Observers\\FacturaObserver\\IFacturaObserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Observers\\FacturaObserver\\IFacturaObserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Observers\\FacturaObserver\\IFacturaNotifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Observers\\FacturaObserver\\IFacturaNotifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Observers\\FacturaObserver\\EmailFacturaObserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Observers\\FacturaObserver\\EmailFacturaObserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Views\\Reserva\\Crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Views\\Reserva\\Crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Views\\Descuentos\\Crear.cshtml",
+              "RelativeDocumentMoniker": "Views\\Descuentos\\Crear.cshtml",
+              "ToolTip": "C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Views\\Descuentos\\Crear.cshtml",
+              "RelativeToolTip": "Views\\Descuentos\\Crear.cshtml",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAcwFsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-05T15:45:18.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Views\\Factura\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Factura\\Index.cshtml",
+              "ToolTip": "C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Views\\Factura\\Index.cshtml",
+              "RelativeToolTip": "Views\\Factura\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-05T15:44:42.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Recibo.cs",
+              "DocumentMoniker": "C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Models\\Recibo.cs",
+              "RelativeDocumentMoniker": "Models\\Recibo.cs",
+              "ToolTip": "C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Models\\Recibo.cs",
+              "RelativeToolTip": "Models\\Recibo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T15:44:22.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Cobro.cs",
+              "DocumentMoniker": "C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Models\\Cobro.cs",
+              "RelativeDocumentMoniker": "Models\\Cobro.cs",
+              "ToolTip": "C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Models\\Cobro.cs",
+              "RelativeToolTip": "Models\\Cobro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T15:44:08.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FacturaApiController.cs",
+              "DocumentMoniker": "C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Controllers\\Api\\FacturaApiController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Api\\FacturaApiController.cs",
+              "ToolTip": "C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Controllers\\Api\\FacturaApiController.cs",
+              "RelativeToolTip": "Controllers\\Api\\FacturaApiController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T15:43:34.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-28T18:11:45.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CobroRequest.cs",
+              "DocumentMoniker": "C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Requests\\CobroRequest.cs",
+              "RelativeDocumentMoniker": "Requests\\CobroRequest.cs",
+              "ToolTip": "C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Requests\\CobroRequest.cs",
+              "RelativeToolTip": "Requests\\CobroRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T15:45:43.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FacturaController.cs",
+              "DocumentMoniker": "C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Controllers\\FacturaController.cs",
+              "RelativeDocumentMoniker": "Controllers\\FacturaController.cs",
+              "ToolTip": "C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Controllers\\FacturaController.cs",
+              "RelativeToolTip": "Controllers\\FacturaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T15:43:24.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IFacturaObserver.cs",
+              "DocumentMoniker": "C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Observers\\FacturaObserver\\IFacturaObserver.cs",
+              "RelativeDocumentMoniker": "Observers\\FacturaObserver\\IFacturaObserver.cs",
+              "ToolTip": "C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Observers\\FacturaObserver\\IFacturaObserver.cs",
+              "RelativeToolTip": "Observers\\FacturaObserver\\IFacturaObserver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T15:42:44.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IFacturaNotifier.cs",
+              "DocumentMoniker": "C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Observers\\FacturaObserver\\IFacturaNotifier.cs",
+              "RelativeDocumentMoniker": "Observers\\FacturaObserver\\IFacturaNotifier.cs",
+              "ToolTip": "C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Observers\\FacturaObserver\\IFacturaNotifier.cs",
+              "RelativeToolTip": "Observers\\FacturaObserver\\IFacturaNotifier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T15:42:40.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FacturaNotifier.cs",
+              "DocumentMoniker": "C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Observers\\FacturaObserver\\FacturaNotifier.cs",
+              "RelativeDocumentMoniker": "Observers\\FacturaObserver\\FacturaNotifier.cs",
+              "ToolTip": "C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Observers\\FacturaObserver\\FacturaNotifier.cs",
+              "RelativeToolTip": "Observers\\FacturaObserver\\FacturaNotifier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T15:41:44.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmailFacturaObserver.cs",
+              "DocumentMoniker": "C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Observers\\FacturaObserver\\EmailFacturaObserver.cs",
+              "RelativeDocumentMoniker": "Observers\\FacturaObserver\\EmailFacturaObserver.cs",
+              "ToolTip": "C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Observers\\FacturaObserver\\EmailFacturaObserver.cs",
+              "RelativeToolTip": "Observers\\FacturaObserver\\EmailFacturaObserver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T15:41:33.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Views\\Reserva\\Crear.cshtml",
+              "RelativeDocumentMoniker": "Views\\Reserva\\Crear.cshtml",
+              "ToolTip": "C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\Views\\Reserva\\Crear.cshtml",
+              "RelativeToolTip": "Views\\Reserva\\Crear.cshtml",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAAAHEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-05T15:37:34.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\pinil\\Downloads\\parqueadero-main\\parqueadero-main\\Parqueadero\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-05T15:15:59.081Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
