@@ -19,10 +19,15 @@ public class ParqueaderoServicio : GenericoServicio<Models.Parqueadero>, IParque
         var nuevoValor = await _repositorio.Insertar(parqueadero);
         var nuevoPiso = new Models.Piso
         {
-            ParqueaderoId = parqueadero.Id,
+            ParqueaderoId = nuevoValor.Id,
             Numero = 1
         };
         await _pisosServicio.Insertar(nuevoPiso);
         return nuevoValor;
+    }
+
+    public async Task<Parqueadero.Dtos.DisponibilidadDto?> ObtenerDisponibilidad(int id)
+    {
+        return await ((IParqueaderoRepositorio)_repositorio).ObtenerDisponibilidadAsync(id);
     }
 }

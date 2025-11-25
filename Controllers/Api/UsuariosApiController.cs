@@ -49,6 +49,12 @@ public class UsuariosApiController : ControllerBase
                 return BadRequest(new { mensaje = "Valor de rol inválido" });
             }
 
+            // Validar que si es Administrador, EmpresaId no sea null
+            if (usuario.Rol == Rol.Administrador && (!usuario.EmpresaId.HasValue || usuario.EmpresaId.Value <= 0))
+            {
+                return BadRequest(new { mensaje = "Debe seleccionar una empresa para el Administrador." });
+            }
+
             var usuarioCreado = await _autenticacionServicio.RegistrarUsuario(usuario);
             return CreatedAtAction(nameof(ObtenerPorId), new { id = usuarioCreado.Id }, usuarioCreado);
         }

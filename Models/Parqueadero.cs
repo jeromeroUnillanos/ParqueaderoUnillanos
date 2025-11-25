@@ -9,7 +9,9 @@ public class Parqueadero
     public decimal Longitud { get; set; }
     public int EmpresaId { get; set; }
 
+    [System.Text.Json.Serialization.JsonIgnore]
+    [Microsoft.AspNetCore.Mvc.ModelBinding.BindNever]
     public Empresa? Empresa { get; set; }
-    public ICollection<Piso> Pisos { get; set; } = [];
-    public ICollection<Tarifa> Tarifas { get; set; } = [];
+    public ICollection<Piso> Pisos { get; set; } = new List<Piso>();
+    public ICollection<Tarifa> Tarifas { get; set; } = new List<Tarifa>();
 }

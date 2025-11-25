@@ -83,6 +83,53 @@ namespace Parqueadero.Migrations
                     b.ToTable("Descuentos");
                 });
 
+            modelBuilder.Entity("Parqueadero.Models.EmailLog", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("AttachmentFileName")
+                        .HasColumnType("text");
+
+                    b.Property<long?>("AttachmentSizeBytes")
+                        .HasColumnType("bigint");
+
+                    b.Property<int>("AttemptCount")
+                        .HasColumnType("integer");
+
+                    b.Property<string>("Body")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<string>("ErrorMessage")
+                        .HasColumnType("text");
+
+                    b.Property<DateTime?>("SentAt")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<string>("Status")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.Property<string>("Subject")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.Property<string>("To")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("EmailLogs");
+                });
+
             modelBuilder.Entity("Parqueadero.Models.Empresa", b =>
                 {
                     b.Property<int>("Id")
@@ -112,6 +159,113 @@ namespace Parqueadero.Migrations
                     b.ToTable("Empresas");
                 });
 
+            modelBuilder.Entity("Parqueadero.Models.FilteredImage", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("ContentType")
+                        .HasColumnType("text");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<byte[]>("Data")
+                        .HasColumnType("bytea");
+
+                    b.Property<string>("FileName")
+                        .HasColumnType("text");
+
+                    b.Property<long>("FileSizeBytes")
+                        .HasColumnType("bigint");
+
+                    b.Property<int>("FilterType")
+                        .HasColumnType("integer");
+
+                    b.Property<string>("ImagePath")
+                        .HasColumnType("text");
+
+                    b.Property<string>("Notes")
+                        .HasColumnType("text");
+
+                    b.Property<int>("OcrJobId")
+                        .HasColumnType("integer");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("FilterType");
+
+                    b.HasIndex("OcrJobId");
+
+                    b.ToTable("FilteredImages");
+                });
+
+            modelBuilder.Entity("Parqueadero.Models.OcrJob", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
+
+                    b.Property<decimal?>("Confianza")
+                        .HasColumnType("numeric");
+
+                    b.Property<int>("Estado")
+                        .HasColumnType("integer");
+
+                    b.Property<DateTime?>("FechaActualizacion")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<DateTime?>("FechaCompletado")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<DateTime>("FechaCreacion")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<string>("ImagePath")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.Property<int>("IntentosCuenta")
+                        .HasColumnType("integer");
+
+                    b.Property<int>("MaxIntentos")
+                        .HasColumnType("integer");
+
+                    b.Property<string>("MensajeError")
+                        .HasColumnType("text");
+
+                    b.Property<string>("OriginalContentType")
+                        .HasColumnType("text");
+
+                    b.Property<byte[]>("OriginalImageData")
+                        .HasColumnType("bytea");
+
+                    b.Property<string>("PlacaDetectada")
+                        .HasColumnType("text");
+
+                    b.Property<string>("RawOcrResponse")
+                        .HasColumnType("text");
+
+                    b.Property<string>("RecognizerUsed")
+                        .HasColumnType("text");
+
+                    b.Property<int>("ReservaId")
+                        .HasColumnType("integer");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("Estado");
+
+                    b.HasIndex("ReservaId");
+
+                    b.ToTable("OcrJobs");
+                });
+
             modelBuilder.Entity("Parqueadero.Models.Parqueadero", b =>
                 {
                     b.Property<int>("Id")
@@ -128,10 +282,10 @@ namespace Parqueadero.Migrations
                         .HasColumnType("integer");
 
                     b.Property<decimal>("Latitud")
-                        .HasColumnType("numeric");
+                        .HasColumnType("decimal(9,6)");
 
                     b.Property<decimal>("Longitud")
-                        .HasColumnType("numeric");
+                        .HasColumnType("decimal(9,6)");
 
                     b.Property<string>("Nombre")
                         .IsRequired()
@@ -251,6 +405,9 @@ namespace Parqueadero.Migrations
 
                     b.HasIndex("ZonaId");
 
+                    b.HasIndex("VehiculoId", "Estado")
+                        .HasDatabaseName("IX_Reserva_VehiculoId_Estado");
+
                     b.ToTable("Reservas");
                 });
 
@@ -346,6 +503,9 @@ namespace Parqueadero.Migrations
 
                     b.HasKey("Id");
 
+                    b.HasIndex("Placa")
+                        .IsUnique();
+
                     b.HasIndex("UsuarioId");
 
                     b.ToTable("Vehiculos");
@@ -365,6 +525,12 @@ namespace Parqueadero.Migrations
 
                     b.Property<int>("Estado")
                         .HasColumnType("integer");
+
+                    b.Property<double>("Latitud")
+                        .HasColumnType("double precision");
+
+                    b.Property<double>("Longitud")
+                        .HasColumnType("double precision");
 
                     b.Property<string>("Nombre")
                         .IsRequired()
@@ -387,7 +553,8 @@ namespace Parqueadero.Migrations
                 {
                     b.HasOne("Parqueadero.Models.Descuento", "Descuento")
                         .WithMany()
-                        .HasForeignKey("DescuentoId");
+                        .HasForeignKey("DescuentoId")
+                        .OnDelete(DeleteBehavior.SetNull);
 
                     b.HasOne("Parqueadero.Models.Reserva", "Reserva")
                         .WithMany()
@@ -398,7 +565,7 @@ namespace Parqueadero.Migrations
                     b.HasOne("Parqueadero.Models.Tarifa", "Tarifa")
                         .WithMany()
                         .HasForeignKey("TarifaId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
 
                     b.Navigation("Descuento");
@@ -406,6 +573,28 @@ namespace Parqueadero.Migrations
                     b.Navigation("Reserva");
 
                     b.Navigation("Tarifa");
+                });
+
+            modelBuilder.Entity("Parqueadero.Models.FilteredImage", b =>
+                {
+                    b.HasOne("Parqueadero.Models.OcrJob", "OcrJob")
+                        .WithMany()
+                        .HasForeignKey("OcrJobId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("OcrJob");
+                });
+
+            modelBuilder.Entity("Parqueadero.Models.OcrJob", b =>
+                {
+                    b.HasOne("Parqueadero.Models.Reserva", "Reserva")
+                        .WithMany()
+                        .HasForeignKey("ReservaId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Reserva");
                 });
 
             modelBuilder.Entity("Parqueadero.Models.Parqueadero", b =>
@@ -421,11 +610,13 @@ namespace Parqueadero.Migrations
 
             modelBuilder.Entity("Parqueadero.Models.Piso", b =>
                 {
-                    b.HasOne("Parqueadero.Models.Parqueadero", null)
+                    b.HasOne("Parqueadero.Models.Parqueadero", "Parqueadero")
                         .WithMany("Pisos")
                         .HasForeignKey("ParqueaderoId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
+
+                    b.Navigation("Parqueadero");
                 });
 
             modelBuilder.Entity("Parqueadero.Models.Recibo", b =>
@@ -456,7 +647,7 @@ namespace Parqueadero.Migrations
                     b.HasOne("Parqueadero.Models.Zona", "Zona")
                         .WithMany()
                         .HasForeignKey("ZonaId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
 
                     b.Navigation("Usuario");
@@ -479,11 +670,13 @@ namespace Parqueadero.Migrations
                 {
                     b.HasOne("Parqueadero.Models.Empresa", "Empresa")
                         .WithMany()
-                        .HasForeignKey("EmpresaId");
+                        .HasForeignKey("EmpresaId")
+                        .OnDelete(DeleteBehavior.SetNull);
 
                     b.HasOne("Parqueadero.Models.PlanEspecial", "PlanEspecial")
                         .WithMany()
-                        .HasForeignKey("PlanEspecialId");
+                        .HasForeignKey("PlanEspecialId")
+                        .OnDelete(DeleteBehavior.SetNull);
 
                     b.Navigation("Empresa");
 

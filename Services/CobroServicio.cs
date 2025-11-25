@@ -9,67 +9,91 @@ namespace Parqueadero.Services;
 
 public class CobroServicio : ICobroServicio
 {
+    private readonly ILogger<CobroServicio> _logger;
     private readonly IReservaServicio _reservaServicio;
     private readonly IDescuentoServicio _descuentoServicio;
     private readonly ITarifaServicio _tarifaServicio;
-    private readonly IEnumerable<IDescuentoStrategy> _descuentoStrategy;
-    private readonly IEnumerable<ITarifaStrategy> _tarifaStrategy;
+    private readonly ITarifaCalculadoraService _tarifaCalculadora;
     private readonly ICobroRepositorio _cobroRepositorio;
 
-    public CobroServicio(IReservaServicio reservaServicio, IDescuentoServicio descuentoServicio, ITarifaServicio tarifaServicio, IEnumerable<IDescuentoStrategy> descuentoStrategy, IEnumerable<ITarifaStrategy> tarifaStrategy, ICobroRepositorio cobroRepositorio)
+    public CobroServicio(
+        ILogger<CobroServicio> logger,
+        IReservaServicio reservaServicio,
+        IDescuentoServicio descuentoServicio,
+        ITarifaServicio tarifaServicio,
+        ITarifaCalculadoraService tarifaCalculadora,
+        ICobroRepositorio cobroRepositorio)
     {
+        _logger = logger;
         _reservaServicio = reservaServicio;
         _descuentoServicio = descuentoServicio;
         _tarifaServicio = tarifaServicio;
-        _descuentoStrategy = descuentoStrategy;
-        _tarifaStrategy = tarifaStrategy;
+        _tarifaCalculadora = tarifaCalculadora;
         _cobroRepositorio = cobroRepositorio;
     }
 
     public async Task<Cobro> GenerarCobro(int idReserva, string? codigoDescuento)
     {
-        var reserva = await _reservaServicio.ObtenerPorId(idReserva) ?? throw new ArgumentException("Reserva no encontrada");
-        var tarifa = await _tarifaServicio.ObtenerPorTipoDeVehiculo(reserva.Vehiculo!.TipoVehiculo) ?? throw new ArgumentException("Tarifa no encontrada");
-        Cobro cobro;
-        if (reserva.Usuario!.PlanEspecial is not null)
-        {
-            cobro = new Cobro
-            {
-                ReservaId = idReserva,
-                TarifaId = tarifa.Id,
-                DescuentoId = null,
-                Total = reserva.Usuario.PlanEspecial.Costo,
-                FechaCobro = DateTime.UtcNow
-            };
-        } else
-        {
-            var tarifaStrategy = _tarifaStrategy.FirstOrDefault(ts => ts is TarifaPorHoraStrategy);
+        _logger.LogInformation("Generating charge for reservation {ReservaId}", idReserva);
 
+        var reserva = await _reservaServicio.ObtenerPorId(idReserva)
+            ?? throw new ArgumentException("Reserva no encontrada");
+
+        // Ensure exit time is set
+        if (!reserva.HoraSalida.HasValue)
+        {
             await _reservaServicio.ActualizarHoraSalida(idReserva);
-            var subtotal = tarifaStrategy!.Calcular(tarifa, reserva);
-            IDescuentoStrategy descuentoStrategy;
-            Descuento? descuento = null;
-            if (codigoDescuento is not null)
-            {
-                descuento = await _descuentoServicio.BuscarPorCodigo(codigoDescuento) ?? throw new ArgumentException("Descuento no encontrado");
-                descuentoStrategy = _descuentoStrategy.FirstOrDefault(ds => ds is CodigoDescuentoStrategy);
-                if (descuentoStrategy is null)
-                    throw new ArgumentException("Strategy no encontrado");
-                if (!descuentoStrategy.EsValido(descuento))
-                    throw new ArgumentException("Descuento no valido");
-                subtotal = descuentoStrategy!.Aplicar(descuento, subtotal);
-            }
-            cobro = new Cobro
-            {
-                ReservaId = idReserva,
-                TarifaId = tarifa.Id,
-                DescuentoId = descuento?.Id,
-                Total = subtotal,
-                FechaCobro = DateTime.UtcNow
-            };
+            reserva.HoraSalida = DateTime.UtcNow;
         }
+
+        var tarifa = await _tarifaServicio.ObtenerPorTipoDeVehiculo(reserva.Vehiculo?.TipoVehiculo ?? TipoVehiculo.Auto)
+            ?? throw new ArgumentException("Tarifa no encontrada");
+
+        PlanEspecial? planEspecial = null;
+        Descuento? descuento = null;
+
+        // Check for Plan Especial
+        if (reserva.Usuario?.PlanEspecial is not null)
+        {
+            planEspecial = reserva.Usuario.PlanEspecial;
+            _logger.LogInformation("Plan Especial found: {PlanNombre}", planEspecial.Nombre);
+        }
+
+        // Check for discount coupon
+        if (!string.IsNullOrWhiteSpace(codigoDescuento))
+        {
+            descuento = await _descuentoServicio.BuscarPorCodigo(codigoDescuento);
+            if (descuento != null && !_tarifaCalculadora.EsDescuentoValido(descuento))
+            {
+                _logger.LogWarning("Discount code {Codigo} is invalid or expired", codigoDescuento);
+                descuento = null;
+            }
+            else if (descuento != null)
+            {
+                _logger.LogInformation("Discount applied: {Codigo} ({Porcentaje}%)", descuento.Codigo, descuento.Porcentaje);
+            }
+        }
+
+        // Calculate tariff
+        var calculo = await _tarifaCalculadora.CalcularTarifaAsync(reserva, tarifa, descuento, planEspecial);
+
+        // Create Cobro record
+        var cobro = new Cobro
+        {
+            ReservaId = idReserva,
+            TarifaId = tarifa.Id,
+            DescuentoId = descuento?.Id,
+            Total = calculo.Total,
+            FechaCobro = DateTime.UtcNow
+        };
+
+        _logger.LogInformation(
+            "Charge generated: Base={Base:C}, Surcharge={Surcharge:C}, Discount={Discount:C}, Total={Total:C}",
+            calculo.MontoBruto, calculo.MontoSobreCarga, calculo.MontoDescuento, calculo.Total);
+
         var cobroCreado = await _cobroRepositorio.Insertar(cobro);
         await _reservaServicio.FinalizarReserva(idReserva);
+
         return cobroCreado;
     }
 }

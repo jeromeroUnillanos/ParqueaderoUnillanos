@@ -11,5 +11,5 @@ public class Empresa
     public string Correo { get; set; } = string.Empty;
 
     [JsonIgnore]
-    public ICollection<Parqueadero> Parqueaderos { get; set; } = [];
+    public ICollection<Parqueadero> Parqueaderos { get; set; } = new List<Parqueadero>();
 }

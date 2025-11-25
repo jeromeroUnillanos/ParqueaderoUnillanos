@@ -7,10 +7,13 @@ using Parqueadero.Repositories;
 using Parqueadero.Repositories.Interfaces;
 using Parqueadero.Services;
 using Parqueadero.Services.Interfaces;
+using Parqueadero.Services.BackgroundServices;
+using Parqueadero.Services.OCR;
 using Parqueadero.Strategies.Bill;
 using Parqueadero.Strategies.Descuento;
 using Parqueadero.Strategies.Tarifa;
 using Parqueadero.Builder;
+using Parqueadero.Controllers.Api;
 using QuestPDF.Infrastructure;
 
 // Configurar QuestPDF
@@ -38,11 +41,13 @@ builder.Services.AddDbContext<ApplicationDbContext>(options =>
         builder.Configuration.GetConnectionString("DefaultConnection")
     ));
 
+// lo usamos para configurar HttpClient para Plate Recognizer
+builder.Services.AddHttpClient<IPlateRecognizerService, PlateRecognizerService>();
 
-// Configurar EmailSettings
+// se usó para configurar EmailSettings con datos de .json
 builder.Services.Configure<EmailConfig>(builder.Configuration.GetSection("EmailSettings"));
 
-// Registrar estrategias
+// aquí se registran estrategias
 builder.Services.AddTransient<IDescuentoStrategy, NoDescuentoStrategy>();
 builder.Services.AddTransient<IDescuentoStrategy, CodigoDescuentoStrategy>();
 builder.Services.AddTransient<ITarifaStrategy, TarifaPorHoraStrategy>();
@@ -71,6 +76,8 @@ builder.Services.AddScoped<IDescuentoRepositorio, DescuentoRepositorio>();
 builder.Services.AddScoped<ICobroRepositorio, CobroRepositorio>();
 builder.Services.AddScoped<IReciboRepositorio, ReciboRepositorio>();
 builder.Services.AddScoped<IPlanEspecialRepositorio, PlanEspecialRepositorio>();
+builder.Services.AddScoped<IOcrJobRepositorio, OcrJobRepositorio>();
+builder.Services.AddScoped<IFilteredImageRepositorio, FilteredImageRepositorio>();
 
 // Registrar servicios
 builder.Services.AddScoped<IEncriptacionService, EncriptacionService>();
@@ -88,6 +95,34 @@ builder.Services.AddScoped<IEmailServicio, EmailServicio>();
 builder.Services.AddScoped<IReciboServicio, ReciboServicio>();
 builder.Services.AddScoped<ICobroServicio, CobroServicio>();
 builder.Services.AddScoped<IPlanEspecialServicio, PlanEspecialServicio>();
+builder.Services.AddScoped<IOcrServicio, OcrServicio>();
+builder.Services.AddScoped<IPlateRecognizerService, PlateRecognizerService>();
+builder.Services.AddScoped<IImageFilterService, ImageFilterService>();
+// Register local Tesseract fallback recognizer
+builder.Services.AddScoped<ITesseractPlateRecognizerService, TesseractPlateRecognizerService>();
+// Image storage: choose implementation based on configuration
+var imageStorageMode = builder.Configuration["ImageStorage:Mode"] ?? "FileSystem";
+if (imageStorageMode.Equals("Database", StringComparison.OrdinalIgnoreCase))
+{
+    // Database implementation needs scoped DbContext
+    builder.Services.AddScoped<IImageStorage, DatabaseImageStorage>();
+}
+else
+{
+    // Default: FileSystem
+    builder.Services.AddSingleton<IImageStorage, FileSystemImageStorage>();
+}
+builder.Services.AddScoped<ITarifaCalculadoraService, TarifaCalculadoraService>();
+builder.Services.AddScoped<IReciboGeneradorPdfService, ReciboGeneradorPdfService>();
+// Public API controllers for parking info and receipts
+builder.Services.AddScoped<ParkingPublicApiController>();
+builder.Services.AddScoped<ReceiptsApiController>();
+builder.Services.AddScoped<IGoogleMapsService, GoogleMapsService>();
+builder.Services.AddScoped<IReportingService, ReportingService>();
+
+// Registrar OCR Background Service
+builder.Services.AddSingleton<OcrProcessingBackgroundService>();
+builder.Services.AddHostedService(provider => provider.GetRequiredService<OcrProcessingBackgroundService>());
 
 var app = builder.Build();
 

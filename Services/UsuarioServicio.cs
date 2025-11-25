@@ -34,4 +34,6 @@ public class UsuarioServicio : GenericoServicio<Usuario>, IUsuarioServicio
     {
         await ((IUsuarioRepositorio)_repositorio).AsignarPlanEspecial(usuarioId, planEspecialId);
     }
+
+    public async Task<Usuario?> ObtenerPorEmail(string email) => await ((IUsuarioRepositorio)_repositorio).ObtenerPorEmail(email);
 }

@@ -18,7 +18,12 @@ public class ZonaServicio : GenericoServicio<Zona>, IZonaServicio
 
     public async Task<IEnumerable<Zona>> ObtenerTodosPorTipoVehiculoYPiso(string placa, int pisoId) 
     {
-        var vehiculo = await _vehiculoServicio.ObtenerPorPlaca(placa) ?? throw new Exception("No se encontró el vehículo.");
+        var vehiculo = await _vehiculoServicio.ObtenerPorPlaca(placa);
+        if (vehiculo == null)
+        {
+            // If the vehicle does not exist, return an empty list instead of throwing
+            return Enumerable.Empty<Zona>();
+        }
 
         return await ((IZonaRepositorio)_repositorio).ObtenerTodosPorTipoVehiculoYPiso(vehiculo.TipoVehiculo, pisoId).ToListAsync();
     }

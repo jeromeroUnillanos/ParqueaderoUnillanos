@@ -12,7 +12,9 @@ public class Zona
     public int PisoId { get; set; }
     public TipoVehiculo TipoVehiculo { get; set; }
     public EstadoPlaza Estado { get; set; } = EstadoPlaza.Libre;
-    
+    public double Latitud { get; set; }
+    public double Longitud { get; set; }
+
     [JsonIgnore]
     public virtual Piso? Piso { get; set; }
 }

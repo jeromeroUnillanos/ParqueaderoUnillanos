@@ -19,7 +19,10 @@ public class UsuarioRepositorio : GenericoRepositorio<Usuario>, IUsuarioReposito
         .Include(u => u.PlanEspecial)
         .FirstOrDefaultAsync(u => u.Id == id);
 
-    public IQueryable<Usuario> ObtenerTodosPorEmpresa(int empresaId) => Entities.Where(u => u.EmpresaId == empresaId).Include(u => u.PlanEspecial);
+    public IQueryable<Usuario> ObtenerTodosPorEmpresa(int empresaId) =>
+        Entities.Where(u => (u.EmpresaId == empresaId || u.EmpresaId == null)
+            && (u.Rol == Models.Rol.Cliente || u.Rol == Models.Rol.Trabajador))
+        .Include(u => u.PlanEspecial);
 
     public async Task AsignarPlanEspecial(int usuarioId, int? planEspecialId)
     {

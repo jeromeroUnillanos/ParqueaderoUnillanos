@@ -55,7 +55,7 @@
                         <span asp-validation-for="EmpresaId" class="text-danger"></span>
                     </div>
                 } else {
-                    <input type="hidden" asp-for="EmpresaId" value="@User.FindFirst("EmpresaId").Value">
+                    <input type="hidden" asp-for="EmpresaId" value="@User.FindFirst("EmpresaId")?.Value ?? String.Empty">
                 }
 
                 <div class="form-group">

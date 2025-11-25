@@ -24,4 +24,11 @@ public class PisosRepositorio : GenericoRepositorio<Piso>, IPisosRepositorio
             .Include(p => p.Zonas)
             .Where(p => p.ParqueaderoId == parqueaderoId);
     }
+
+    public IQueryable<Piso> ObtenerPisosPorParqueadero(int parqueaderoId)
+    {
+        return Entities
+            .Include(p => p.Zonas)
+            .Where(p => p.ParqueaderoId == parqueaderoId);
+    }
 }

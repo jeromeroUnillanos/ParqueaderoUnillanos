@@ -28,13 +28,18 @@ public class ReciboServicio : GenericoServicio<Recibo>, IReciboServicio
         var (recibo, detalle) = factory.Crear(cobro);
         await Insertar(recibo);
         recibo = await ObtenerPorId(recibo.Id);
+        if (recibo == null)
+        {
+            throw new ArgumentException("Recibo no encontrado luego de insertar");
+        }
         if (enviarCorreo)
         {
-            _facturaNotifier.NotificarFactura(recibo!, detalle);
-            recibo!.Enviado = true;
-            Actualizar(recibo!);
-        }   
-        return recibo!;
+            // Notificar sólo si el recibo está presente
+            await _facturaNotifier.NotificarFactura(recibo, detalle);
+            recibo.Enviado = true;
+            Actualizar(recibo);
+        }
+        return recibo;
     }
 
     public async Task<(byte[], string, string)> GenerarComprobante(int id, string tipo)
@@ -46,13 +51,13 @@ public class ReciboServicio : GenericoServicio<Recibo>, IReciboServicio
         }
         var strategy = _billStrategySelector.GetStrategy(tipo);
         var content = _contentBuilder
-                        .AddTitle("Recibo")
-                        .AddParagraph("Detalle del recibo")
-                        .AddPrice(recibo.Cobro.Total)
-                        .AddDate(recibo.FechaEmision)
-                        .AddUser(recibo.Cobro.Reserva.Usuario!.Nombre)
-                        .AddNumberBill(recibo.Codigo)
-                        .BuildContent();
+                .AddTitle("Recibo")
+                .AddParagraph("Detalle del recibo")
+                .AddPrice(recibo.Cobro.Total)
+                .AddDate(recibo.FechaEmision)
+                .AddUser(recibo.Cobro.Reserva?.Usuario?.Nombre ?? "N/A")
+                .AddNumberBill(recibo.Codigo)
+                .BuildContent();
         return (strategy.GenerarFactura(content), strategy.TipoContenido(), strategy.ObtenerExtension());
     }
 }

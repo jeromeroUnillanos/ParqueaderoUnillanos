@@ -24,7 +24,9 @@ public class ZonasApiController : ControllerBase
     [HttpGet("TipoVehiculo/{placa}/Piso/{pisoId}")]
     public async Task<ActionResult<IEnumerable<Zona>>> ObtenerTodosPorTipoVehiculo(string placa, int pisoId)
     {
-        return Ok(await _zonasServicio.ObtenerTodosPorTipoVehiculoYPiso(placa, pisoId));
+        var zonas = await _zonasServicio.ObtenerTodosPorTipoVehiculoYPiso(placa, pisoId);
+        // Return empty list when no zonas are found or vehicle is not present
+        return Ok(zonas);
     }
 
     [HttpPost]

@@ -2,6 +2,7 @@ using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Parqueadero.Models;
 using Parqueadero.Services.Interfaces;
+using Parqueadero.Dtos;
 
 namespace Parqueadero.Controllers.Api;
 
@@ -55,6 +56,17 @@ public class VehiculosApiController : ControllerBase
             return NotFound();
         }
         return Ok(vehiculo);
+    }
+
+    [HttpGet("placa/{placa}/ubicacion")]
+    public async Task<ActionResult<UbicacionVehiculoDto>> ObtenerUbicacionPorPlaca(string placa)
+    {
+        var ubicacion = await _vehiculoServicio.ObtenerUbicacionPorPlaca(placa);
+        if (ubicacion == null)
+        {
+            return NotFound(new { mensaje = "Vehículo no encontrado o no tiene reserva activa." });
+        }
+        return Ok(ubicacion);
     }
 
     [HttpPost]

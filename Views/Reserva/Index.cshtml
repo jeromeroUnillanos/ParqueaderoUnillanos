@@ -93,7 +93,9 @@
                         'success'
                     ).then(() => {
                         $('#reservasTable').DataTable().ajax.reload();
-                        $('#cobrarReservaModal').modal('hide');
+                        const cobrarEl = document.getElementById('cobrarReservaModal');
+                        const instanciaCobrar = bootstrap.Modal.getInstance(cobrarEl) || new bootstrap.Modal(cobrarEl);
+                        instanciaCobrar.hide();
                         $('#codigoDescuento').val('');
                         $('#enviarCorreo').prop('checked', false);
                     });
@@ -111,6 +113,18 @@
                 }
             });
         }
+
+        // Elimina cualquier backdrop huérfano al cerrar cualquier modal
+        $(document).on('hidden.bs.modal', function () {
+            $('.modal-backdrop').remove();
+            $('body').removeClass('modal-open');
+        });
+
+        // Fallback: si el usuario hace clic en el fondo oscuro, también lo elimina
+        $(document).on('click', '.modal-backdrop', function () {
+            $(this).remove();
+            $('body').removeClass('modal-open');
+        });
 
         $(document).ready(function () {
             const estadoReserva = {
@@ -189,6 +203,8 @@
                 }
             });
 
+            
+
             $(document).on('click', '.cancelar-reserva', function() {
                 const reservaId = $(this).data('id');
                 
@@ -212,6 +228,12 @@
                                     'La reserva ha sido cancelada.',
                                     'success'
                                 ).then(() => {
+                                    		// Cerrar cualquier modal visible de forma segura
+                                    		$('.modal.show').each(function () {
+                                            const inst = bootstrap.Modal.getInstance(this) || new bootstrap.Modal(this);
+                                            inst.hide();
+                                        });
+                                }).then(() => {
                                     $('#reservasTable').DataTable().ajax.reload();
                                 });
                             },
@@ -230,6 +252,32 @@
                     }
                 });
             });
+
+            // Global AJAX error handler: ensure modals and backdrops are cleaned up
+            $(document).ajaxError(function () {
+                // Hide any shown Bootstrap modals safely
+                $('.modal.show').each(function () {
+                    try {
+                        const inst = bootstrap.Modal.getInstance(this) || new bootstrap.Modal(this);
+                        inst.hide();
+                    } catch (e) {
+                        // fallback: jQuery hide
+                        $(this).modal('hide');
+                    }
+                });
+
+                // Remove any orphan backdrops and body modal-open class
+                $('.modal-backdrop').remove();
+                $('body').removeClass('modal-open');
+            });
+
+            // Periodic cleanup: if backdrop exists but no modal is shown, remove backdrop
+            setInterval(function () {
+                if ($('.modal-backdrop').length > 0 && $('.modal.show').length === 0) {
+                    $('.modal-backdrop').remove();
+                    $('body').removeClass('modal-open');
+                }
+            }, 2000);
         });
     </script>
 }

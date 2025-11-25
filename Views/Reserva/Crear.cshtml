@@ -240,9 +240,13 @@
                             select.empty();
                             select.append('<option value="">Seleccione una zona</option>');
                             zonas.forEach(function(zona) {
-                            select.append(`<option value="${zona.id}">${zona.nombre}</option>`);
+                                select.append(`<option value="${zona.id}">${zona.nombre}</option>`);
+                            });
+                        })
+                        .fail(function(xhr) {
+                            const msg = (xhr.responseJSON && xhr.responseJSON.mensaje) ? xhr.responseJSON.mensaje : 'No se pudieron cargar las zonas';
+                            Swal.fire({ icon: 'error', title: 'Error', text: msg });
                         });
-                    });
                 }
             });
 
@@ -273,10 +277,14 @@
                             const select = $('#zonaId');
                             select.empty();
                             select.append('<option value="">Seleccione una zona</option>');
-                        zonas.forEach(function(zona) {
-                            select.append(`<option value="${zona.id}">${zona.nombre}</option>`);
+                            zonas.forEach(function(zona) {
+                                select.append(`<option value="${zona.id}">${zona.nombre}</option>`);
+                            });
+                        })
+                        .fail(function(xhr) {
+                            const msg = (xhr.responseJSON && xhr.responseJSON.mensaje) ? xhr.responseJSON.mensaje : 'No se pudieron cargar las zonas';
+                            Swal.fire({ icon: 'error', title: 'Error', text: msg });
                         });
-                    });
                 }
             });
 

@@ -1,499 +1,260 @@
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/appsettings.Development.json
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/appsettings.json
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Parqueadero.staticwebassets.runtime.json
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Parqueadero.staticwebassets.endpoints.json
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/LatoFont/Lato-Black.ttf
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/LatoFont/Lato-BlackItalic.ttf
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/LatoFont/Lato-Bold.ttf
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/LatoFont/Lato-BoldItalic.ttf
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/LatoFont/Lato-ExtraBold.ttf
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/LatoFont/Lato-ExtraBoldItalic.ttf
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/LatoFont/Lato-ExtraLight.ttf
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/LatoFont/Lato-ExtraLightItalic.ttf
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/LatoFont/Lato-Italic.ttf
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/LatoFont/Lato-Light.ttf
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/LatoFont/Lato-LightItalic.ttf
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/LatoFont/Lato-Medium.ttf
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/LatoFont/Lato-MediumItalic.ttf
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/LatoFont/Lato-Regular.ttf
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/LatoFont/Lato-SemiBold.ttf
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/LatoFont/Lato-SemiBoldItalic.ttf
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/LatoFont/Lato-Thin.ttf
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/LatoFont/Lato-ThinItalic.ttf
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/LatoFont/OFL.txt
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Parqueadero
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Parqueadero.deps.json
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Parqueadero.runtimeconfig.json
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Parqueadero.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Parqueadero.pdb
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/BCrypt.Net-Next.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/BouncyCastle.Cryptography.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Humanizer.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/MailKit.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Microsoft.Bcl.AsyncInterfaces.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Microsoft.Build.Locator.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Microsoft.CodeAnalysis.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Microsoft.CodeAnalysis.CSharp.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Microsoft.CodeAnalysis.Workspaces.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.Abstractions.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.Design.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.Relational.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Microsoft.Extensions.Caching.Abstractions.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Microsoft.Extensions.Caching.Memory.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Microsoft.Extensions.Configuration.Abstractions.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Microsoft.Extensions.DependencyInjection.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Microsoft.Extensions.DependencyModel.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Microsoft.Extensions.Logging.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Microsoft.Extensions.Logging.Abstractions.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Microsoft.Extensions.Options.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Microsoft.Extensions.Primitives.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/MimeKit.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Mono.TextTemplating.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Npgsql.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/Npgsql.EntityFrameworkCore.PostgreSQL.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/QuestPDF.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/System.CodeDom.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/System.Composition.AttributedModel.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/System.Composition.Convention.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/System.Composition.Hosting.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/System.Composition.Runtime.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/System.Composition.TypedParts.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/runtimes/linux-arm64/native/libQuestPdfSkia.so
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/runtimes/linux-arm64/native/libcrypto.so
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/runtimes/linux-arm64/native/libjpeg.so.8
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/runtimes/linux-arm64/native/libqpdf.so
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/runtimes/linux-musl-x64/native/libQuestPdfSkia.so
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/runtimes/linux-musl-x64/native/libcrypto.so
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/runtimes/linux-musl-x64/native/libjpeg.so.8
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/runtimes/linux-musl-x64/native/libqpdf.so
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/runtimes/linux-x64/native/libQuestPdfSkia.so
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/runtimes/linux-x64/native/libcrypto.so
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/runtimes/linux-x64/native/libjpeg.so.8
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/runtimes/linux-x64/native/libqpdf.so
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/runtimes/osx-arm64/native/libQuestPdfSkia.dylib
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/runtimes/osx-arm64/native/libcrypto.dylib
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/runtimes/osx-arm64/native/libjpeg.dylib
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/runtimes/osx-arm64/native/libqpdf.dylib
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/runtimes/osx-x64/native/libQuestPdfSkia.dylib
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/runtimes/osx-x64/native/libcrypto.dylib
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/runtimes/osx-x64/native/libjpeg.dylib
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/runtimes/osx-x64/native/libqpdf.dylib
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/runtimes/win-x64/native/QuestPdfSkia.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/runtimes/win-x64/native/libgcc_s_seh-1.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/runtimes/win-x64/native/libstdc++-6.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/runtimes/win-x64/native/libwinpthread-1.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/runtimes/win-x64/native/qpdf.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/runtimes/win-x86/native/QuestPdfSkia.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/runtimes/win-x86/native/libgcc_s_dw2-1.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/runtimes/win-x86/native/libstdc++-6.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/runtimes/win-x86/native/libwinpthread-1.dll
-/workspaces/dotnet-postgres/Parqueadero/bin/Debug/net9.0/runtimes/win-x86/native/qpdf.dll
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/Parqueadero.csproj.AssemblyReference.cache
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/Parqueadero.GeneratedMSBuildEditorConfig.editorconfig
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/Parqueadero.AssemblyInfoInputs.cache
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/Parqueadero.AssemblyInfo.cs
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/Parqueadero.csproj.CoreCompileInputs.cache
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/Parqueadero.MvcApplicationPartsAssemblyInfo.cache
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/Parqueadero.RazorAssemblyInfo.cache
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/Parqueadero.RazorAssemblyInfo.cs
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/scopedcss/Views/Shared/_Layout.cshtml.rz.scp.css
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/scopedcss/bundle/Parqueadero.styles.css
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/scopedcss/projectbundle/Parqueadero.bundle.scp.css
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/qksh7vmlp6-t6sxvhniln.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/9238t6n5dd-b9sayid5wm.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/84hruwr7mc-61n19gt1b8.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/wf8wsxm8hg-xeqmoxmrwn.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/c0gas9stzz-xtxxf3hu2r.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/nl61vspgi0-bqjiyaj88i.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/s2jgt47n7x-c2jlpeoesf.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/zka2vae79h-erw9l3u2r3.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/zwm0lyybs3-aexeepp0ev.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/bkcmym70xr-d7shbmvgxk.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/gc6dfjxn97-ausgxo2sd3.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/e42sc799op-k8d9w2qqmf.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/pw411dkk4p-cosvhxvwiu.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/8tfdbrdygb-ub07r2b239.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/a11l14jjh1-fvhpjtyr6v.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/hdsn584450-b7pk76d08c.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/ly280ekfai-fsbi9cje9m.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/0lymtap1y2-rzd6atqjts.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/1ovd17a3vi-ee0r1s7dh0.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/gua4od8stc-dxx9fxp4il.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/bmjblempfw-jd9uben2k1.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/7kh1wfbiyf-khv3u5hwcm.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/dzp7s41ai9-r4e9w2rdcm.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/ahdjxhtdrd-lcd1t2u6c8.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/jesf9w17jm-c2oey78nd0.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/jyavkpwaeq-tdbxkamptv.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/glcrlcx5g0-j5mq2jizvt.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/01idj13u5q-06098lyss8.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/loa5t9pbfl-nvvlpmu67g.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/lth3tdld9o-s35ty4nyc5.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/wrxmohqb8v-pj5nd1wqec.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/npuf2il2dd-46ein0sx1k.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/f8zl6xunk7-v0zj4ognzu.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/7shmdhysq9-37tfw0ft22.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/0c25xvrf9x-hrwsygsryq.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/j0ao3szy1v-pk9g2wxc8p.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/i8731fjjh7-ft3s53vfgj.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/ghqkernir9-6cfz1n2cew.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/8yqgco3ipk-6pdc2jztkx.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/7ug4ptj57p-493y06b0oq.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/q4lvtln60o-iovd86k7lj.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/i0q6paex1z-vr1egmr9el.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/btv1oksqel-kbrnm935zg.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/d9y8dm0ide-jj8uyg4cgr.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/vldwqnjbh9-y7v9cxd14o.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/gujnddoyrm-notf2xhcfb.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/e3yqf84a70-h1s4sie4z3.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/82cpg1medh-63fj8s7r0e.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/35o50w65d8-0j3bgjxly4.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/uavxprcqj0-47otxtyo56.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/na0c2lqlr5-4v8eqarkd7.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/a0ycf3edzw-356vix0kms.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/g3m3l7ntgn-83jwlth58m.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/nceyoo9jq3-mrlpezrjn3.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/g406ppp7rt-lzl9nlhx6b.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/stcvnkfi7e-ag7o75518u.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/7phisc5vij-x0q3zqp4vz.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/9ysqc59m5d-0i3buxo5is.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/ry4c3h00ze-o1o13a6vjx.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/0b27bck4cu-ttgo8qnofa.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/c0nhbcbwl6-2z0ns9nrw6.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/y8virw23er-muycvpuwrr.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/gxxsdktptx-87fc7y1x7t.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/jtynmfjt4a-mlv21k5csn.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/zpp9ecd9pr-jikezjvqnw.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/compressed/9roa7d1fi8-jikezjvqnw.gz
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/staticwebassets.build.json
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/staticwebassets.development.json
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/staticwebassets.build.endpoints.json
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/staticwebassets/msbuild.Parqueadero.Microsoft.AspNetCore.StaticWebAssets.props
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/staticwebassets/msbuild.Parqueadero.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/staticwebassets/msbuild.build.Parqueadero.props
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/staticwebassets/msbuild.buildMultiTargeting.Parqueadero.props
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/staticwebassets/msbuild.buildTransitive.Parqueadero.props
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/staticwebassets.pack.json
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/Parquead.8CEDC8BA.Up2Date
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/Parqueadero.dll
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/refint/Parqueadero.dll
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/Parqueadero.pdb
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/Parqueadero.genruntimeconfig.cache
-/workspaces/dotnet-postgres/Parqueadero/obj/Debug/net9.0/ref/Parqueadero.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\appsettings.Development.json
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-Black.ttf
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-BlackItalic.ttf
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-Bold.ttf
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-BoldItalic.ttf
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-ExtraBold.ttf
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-ExtraBoldItalic.ttf
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-ExtraLight.ttf
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-ExtraLightItalic.ttf
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-Italic.ttf
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-Light.ttf
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-LightItalic.ttf
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-Medium.ttf
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-MediumItalic.ttf
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-Regular.ttf
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-SemiBold.ttf
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-SemiBoldItalic.ttf
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-Thin.ttf
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-ThinItalic.ttf
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\OFL.txt
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\appsettings.json
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Parqueadero.staticwebassets.runtime.json
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Parqueadero.staticwebassets.endpoints.json
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Parqueadero.exe
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Parqueadero.deps.json
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Parqueadero.runtimeconfig.json
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Parqueadero.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Parqueadero.pdb
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\BCrypt.Net-Next.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\BouncyCastle.Cryptography.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Humanizer.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\MailKit.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.Build.Locator.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\MimeKit.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Mono.TextTemplating.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Npgsql.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\QuestPDF.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\System.CodeDom.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\System.Composition.AttributedModel.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\System.Composition.Convention.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\System.Composition.Hosting.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\System.Composition.Runtime.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\System.Composition.TypedParts.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\linux-arm64\native\libQuestPdfSkia.so
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\linux-arm64\native\libcrypto.so
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\linux-arm64\native\libjpeg.so.8
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\linux-arm64\native\libqpdf.so
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libQuestPdfSkia.so
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libcrypto.so
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libjpeg.so.8
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libqpdf.so
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\linux-x64\native\libQuestPdfSkia.so
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\linux-x64\native\libcrypto.so
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\linux-x64\native\libjpeg.so.8
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\linux-x64\native\libqpdf.so
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\osx-arm64\native\libQuestPdfSkia.dylib
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\osx-arm64\native\libcrypto.dylib
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\osx-arm64\native\libjpeg.dylib
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\osx-arm64\native\libqpdf.dylib
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\osx-x64\native\libQuestPdfSkia.dylib
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\osx-x64\native\libcrypto.dylib
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\osx-x64\native\libjpeg.dylib
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\osx-x64\native\libqpdf.dylib
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\win-x64\native\QuestPdfSkia.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\win-x64\native\libgcc_s_seh-1.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\win-x64\native\libstdc++-6.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\win-x64\native\libwinpthread-1.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\win-x64\native\qpdf.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\win-x86\native\QuestPdfSkia.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\win-x86\native\libgcc_s_dw2-1.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\win-x86\native\libstdc++-6.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\win-x86\native\libwinpthread-1.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\win-x86\native\qpdf.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\Parqueadero.csproj.AssemblyReference.cache
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\Parqueadero.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\Parqueadero.AssemblyInfoInputs.cache
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\Parqueadero.AssemblyInfo.cs
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\Parqueadero.csproj.CoreCompileInputs.cache
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\Parqueadero.MvcApplicationPartsAssemblyInfo.cache
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\Parqueadero.RazorAssemblyInfo.cache
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\Parqueadero.RazorAssemblyInfo.cs
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\scopedcss\bundle\Parqueadero.styles.css
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\scopedcss\projectbundle\Parqueadero.bundle.scp.css
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\qksh7vmlp6-t6sxvhniln.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\9238t6n5dd-b9sayid5wm.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\84hruwr7mc-61n19gt1b8.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\wf8wsxm8hg-xeqmoxmrwn.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\c0gas9stzz-xtxxf3hu2r.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\nl61vspgi0-bqjiyaj88i.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\s2jgt47n7x-c2jlpeoesf.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\zka2vae79h-erw9l3u2r3.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\zwm0lyybs3-aexeepp0ev.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\bkcmym70xr-d7shbmvgxk.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\gc6dfjxn97-ausgxo2sd3.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\e42sc799op-k8d9w2qqmf.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\pw411dkk4p-cosvhxvwiu.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\8tfdbrdygb-ub07r2b239.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\a11l14jjh1-fvhpjtyr6v.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\hdsn584450-b7pk76d08c.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\ly280ekfai-fsbi9cje9m.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\0lymtap1y2-rzd6atqjts.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\1ovd17a3vi-ee0r1s7dh0.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\gua4od8stc-dxx9fxp4il.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\bmjblempfw-jd9uben2k1.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\7kh1wfbiyf-khv3u5hwcm.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\dzp7s41ai9-r4e9w2rdcm.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\ahdjxhtdrd-lcd1t2u6c8.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\jesf9w17jm-c2oey78nd0.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\jyavkpwaeq-tdbxkamptv.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\glcrlcx5g0-j5mq2jizvt.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\01idj13u5q-06098lyss8.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\loa5t9pbfl-nvvlpmu67g.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\lth3tdld9o-s35ty4nyc5.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\wrxmohqb8v-pj5nd1wqec.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\npuf2il2dd-46ein0sx1k.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\f8zl6xunk7-v0zj4ognzu.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\7shmdhysq9-37tfw0ft22.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\0c25xvrf9x-hrwsygsryq.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\j0ao3szy1v-pk9g2wxc8p.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\i8731fjjh7-ft3s53vfgj.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\ghqkernir9-6cfz1n2cew.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\8yqgco3ipk-6pdc2jztkx.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\7ug4ptj57p-493y06b0oq.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\q4lvtln60o-iovd86k7lj.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\i0q6paex1z-vr1egmr9el.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\btv1oksqel-kbrnm935zg.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\d9y8dm0ide-jj8uyg4cgr.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\vldwqnjbh9-y7v9cxd14o.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\gujnddoyrm-notf2xhcfb.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\e3yqf84a70-h1s4sie4z3.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\82cpg1medh-63fj8s7r0e.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\35o50w65d8-0j3bgjxly4.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\uavxprcqj0-47otxtyo56.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\na0c2lqlr5-4v8eqarkd7.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\a0ycf3edzw-356vix0kms.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\g3m3l7ntgn-83jwlth58m.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\nceyoo9jq3-mrlpezrjn3.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\g406ppp7rt-lzl9nlhx6b.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\stcvnkfi7e-ag7o75518u.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\7phisc5vij-x0q3zqp4vz.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\9ysqc59m5d-0i3buxo5is.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\ry4c3h00ze-o1o13a6vjx.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\0b27bck4cu-ttgo8qnofa.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\c0nhbcbwl6-2z0ns9nrw6.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\y8virw23er-muycvpuwrr.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\gxxsdktptx-87fc7y1x7t.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\jtynmfjt4a-mlv21k5csn.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\zpp9ecd9pr-ijkmpq2cm3.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\9roa7d1fi8-ijkmpq2cm3.gz
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\staticwebassets.build.json
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\staticwebassets.build.json.cache
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\staticwebassets.development.json
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\staticwebassets.build.endpoints.json
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\Parquead.8CEDC8BA.Up2Date
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\Parqueadero.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\refint\Parqueadero.dll
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\Parqueadero.pdb
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\Parqueadero.genruntimeconfig.cache
-C:\Users\pinil\Downloads\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\ref\Parqueadero.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\appsettings.Development.json
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\appsettings.json
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Parqueadero.staticwebassets.runtime.json
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Parqueadero.staticwebassets.endpoints.json
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\x86\leptonica-1.80.0.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\x86\tesseract41.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\x64\leptonica-1.80.0.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\x64\tesseract41.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-Black.ttf
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-BlackItalic.ttf
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-Bold.ttf
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-BoldItalic.ttf
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-ExtraBold.ttf
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-ExtraBoldItalic.ttf
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-ExtraLight.ttf
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-ExtraLightItalic.ttf
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-Italic.ttf
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-Light.ttf
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-LightItalic.ttf
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-Medium.ttf
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-MediumItalic.ttf
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-Regular.ttf
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-SemiBold.ttf
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-SemiBoldItalic.ttf
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-Thin.ttf
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\Lato-ThinItalic.ttf
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\LatoFont\OFL.txt
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Parqueadero.exe
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\BCrypt.Net-Next.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\BouncyCastle.Cryptography.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Humanizer.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\MailKit.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\MimeKit.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Newtonsoft.Json.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Npgsql.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\QuestPDF.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\SixLabors.ImageSharp.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\System.CodeDom.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Tesseract.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\linux-arm64\native\libQuestPdfSkia.so
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\linux-arm64\native\libcrypto.so
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\linux-arm64\native\libjpeg.so.8
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\linux-arm64\native\libqpdf.so
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libQuestPdfSkia.so
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libcrypto.so
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libjpeg.so.8
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libqpdf.so
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\linux-x64\native\libQuestPdfSkia.so
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\linux-x64\native\libcrypto.so
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\linux-x64\native\libjpeg.so.8
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\linux-x64\native\libqpdf.so
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\osx-arm64\native\libQuestPdfSkia.dylib
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\osx-arm64\native\libcrypto.dylib
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\osx-arm64\native\libjpeg.dylib
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\osx-arm64\native\libqpdf.dylib
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\osx-x64\native\libQuestPdfSkia.dylib
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\osx-x64\native\libcrypto.dylib
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\osx-x64\native\libjpeg.dylib
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\osx-x64\native\libqpdf.dylib
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\win-x64\native\QuestPdfSkia.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\win-x64\native\libgcc_s_seh-1.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\win-x64\native\libstdc++-6.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\win-x64\native\libwinpthread-1.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\win-x64\native\qpdf.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\win-x86\native\QuestPdfSkia.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\win-x86\native\libgcc_s_dw2-1.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\win-x86\native\libstdc++-6.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\win-x86\native\libwinpthread-1.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\runtimes\win-x86\native\qpdf.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\Parqueadero.csproj.AssemblyReference.cache
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\Parqueadero.GeneratedMSBuildEditorConfig.editorconfig
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\Parqueadero.AssemblyInfoInputs.cache
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\Parqueadero.AssemblyInfo.cs
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\Parqueadero.csproj.CoreCompileInputs.cache
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\Parqueadero.MvcApplicationPartsAssemblyInfo.cache
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\Parqueadero.RazorAssemblyInfo.cache
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\Parqueadero.RazorAssemblyInfo.cs
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\Parqueadero.sourcelink.json
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\scopedcss\bundle\Parqueadero.styles.css
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\scopedcss\projectbundle\Parqueadero.bundle.scp.css
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\qksh7vmlp6-t6sxvhniln.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\9238t6n5dd-b9sayid5wm.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\84hruwr7mc-61n19gt1b8.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\wf8wsxm8hg-xeqmoxmrwn.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\d777bpk0ff-5831bwqy8v.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\c0gas9stzz-xtxxf3hu2r.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\nl61vspgi0-bqjiyaj88i.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\s2jgt47n7x-c2jlpeoesf.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\zka2vae79h-erw9l3u2r3.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\zwm0lyybs3-aexeepp0ev.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\bkcmym70xr-d7shbmvgxk.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\gc6dfjxn97-ausgxo2sd3.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\e42sc799op-k8d9w2qqmf.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\pw411dkk4p-cosvhxvwiu.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\8tfdbrdygb-ub07r2b239.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\a11l14jjh1-fvhpjtyr6v.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\hdsn584450-b7pk76d08c.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\ly280ekfai-fsbi9cje9m.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\0lymtap1y2-rzd6atqjts.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\1ovd17a3vi-ee0r1s7dh0.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\gua4od8stc-dxx9fxp4il.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\bmjblempfw-jd9uben2k1.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\7kh1wfbiyf-khv3u5hwcm.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\dzp7s41ai9-r4e9w2rdcm.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\ahdjxhtdrd-lcd1t2u6c8.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\jesf9w17jm-c2oey78nd0.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\jyavkpwaeq-tdbxkamptv.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\glcrlcx5g0-j5mq2jizvt.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\01idj13u5q-06098lyss8.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\loa5t9pbfl-nvvlpmu67g.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\lth3tdld9o-s35ty4nyc5.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\wrxmohqb8v-u4upgkz74x.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\npuf2il2dd-46ein0sx1k.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\f8zl6xunk7-v0zj4ognzu.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\7shmdhysq9-37tfw0ft22.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\0c25xvrf9x-hrwsygsryq.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\j0ao3szy1v-pk9g2wxc8p.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\i8731fjjh7-ft3s53vfgj.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\ghqkernir9-6cfz1n2cew.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\8yqgco3ipk-6pdc2jztkx.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\7ug4ptj57p-493y06b0oq.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\q4lvtln60o-iovd86k7lj.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\i0q6paex1z-vr1egmr9el.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\btv1oksqel-kbrnm935zg.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\d9y8dm0ide-jj8uyg4cgr.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\vldwqnjbh9-y7v9cxd14o.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\gujnddoyrm-notf2xhcfb.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\e3yqf84a70-h1s4sie4z3.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\82cpg1medh-63fj8s7r0e.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\35o50w65d8-0j3bgjxly4.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\uavxprcqj0-47otxtyo56.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\na0c2lqlr5-4v8eqarkd7.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\a0ycf3edzw-356vix0kms.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\g3m3l7ntgn-83jwlth58m.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\nceyoo9jq3-mrlpezrjn3.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\g406ppp7rt-lzl9nlhx6b.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\stcvnkfi7e-ag7o75518u.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\7phisc5vij-x0q3zqp4vz.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\9ysqc59m5d-0i3buxo5is.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\ry4c3h00ze-o1o13a6vjx.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\0b27bck4cu-ttgo8qnofa.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\c0nhbcbwl6-2z0ns9nrw6.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\y8virw23er-muycvpuwrr.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\gxxsdktptx-87fc7y1x7t.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\jtynmfjt4a-mlv21k5csn.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\zpp9ecd9pr-5eillb6u7p.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\compressed\9roa7d1fi8-5eillb6u7p.gz
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\staticwebassets.build.json
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\staticwebassets.development.json
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\Parquead.8CEDC8BA.Up2Date
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\Parqueadero.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\refint\Parqueadero.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\Parqueadero.pdb
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Parqueadero.deps.json
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Parqueadero.runtimeconfig.json
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Parqueadero.dll
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\bin\Debug\net9.0\Parqueadero.pdb
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\Parqueadero.genruntimeconfig.cache
+D:\Estudio\Estudio\Universidad\12 Semestre\AVANZADAS\parqueadero-main\parqueadero-main\parqueadero-main\Parqueadero\obj\Debug\net9.0\ref\Parqueadero.dll

@@ -31,6 +31,7 @@ public class DashboardController : Controller
             Rol.SuperUsuario => RedirectToAction("SuperAdmin"),
             Rol.Administrador => RedirectToAction("Admin"),
             Rol.Trabajador => RedirectToAction("Trabajador"),
+            Rol.Cliente => RedirectToAction("Index", "Home"),
             _ => RedirectToAction("Index", "Home")
         };
     }

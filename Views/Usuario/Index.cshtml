@@ -126,7 +126,9 @@
                     icon: 'success',
                     confirmButtonText: 'OK'
                 });
-                $('#asignarPlanModal').modal('hide');
+                const asignarEl = document.getElementById('asignarPlanModal');
+                const instanciaAsignar = bootstrap.Modal.getInstance(asignarEl) || new bootstrap.Modal(asignarEl);
+                instanciaAsignar.hide();
                 $('#usuariosTable').DataTable().ajax.reload();
             })
             .catch(error => {

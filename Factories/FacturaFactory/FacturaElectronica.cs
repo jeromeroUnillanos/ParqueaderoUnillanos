@@ -17,7 +17,7 @@ public class FacturaElectronica : IFactura
             <h1>Factura Electrónica</h1>
             <p>Total: {Cobro.Total:C}</p>
             <p>Fecha: {Cobro.FechaCobro}</p>
-            <p>Cliente: {Cobro.Reserva.Usuario?.Correo}</p>
+            <p>Cliente: {Cobro.Reserva?.Usuario?.Correo ?? "N/A"}</p>
         </body>
         </html>
         """;

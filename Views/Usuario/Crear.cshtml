@@ -35,7 +35,7 @@
                     <div class="col-md-6">
                         <div class="form-group">
                             <label asp-for="Rol">Rol</label>
-                            <select asp-for="Rol" class="form-control" required>
+                            <select asp-for="Rol" class="form-control" id="Rol" required>
                                 <option value="">Seleccione un rol</option>
                                 <option value="1">Administrador</option>
                                 <option value="2">Trabajador</option>
@@ -61,16 +61,16 @@
                         </div>
                     </div>
                     @if (User.IsInRole("SuperUsuario")) {
-                        <div class="col-md-6">
+                        <div class="col-md-6" id="empresaGroup" style="display:none;">
                             <div class="form-group">
                                 <label asp-for="EmpresaId">Empresa</label>
-                                <select asp-for="EmpresaId" class="form-control" required>
+                                <select asp-for="EmpresaId" class="form-control" id="EmpresaId">
                                 </select>
                                 <span asp-validation-for="EmpresaId" class="text-danger"></span>
                             </div>
                         </div>
                     } else {
-                        <input type="hidden" asp-for="EmpresaId" value="@User.FindFirst("EmpresaId").Value"/>
+                        <input type="hidden" asp-for="EmpresaId" value="@User.FindFirst("EmpresaId")?.Value ?? String.Empty"/>
                     }
                 </div>
                 <div class="mt-4">
@@ -85,6 +85,7 @@
 @section Scripts{
     <script>
         $(document).ready(function () {
+            // Cargar empresas
             $.get('/api/Empresas', function(empresas) {
                 var select = $('#EmpresaId');
                 select.empty();
@@ -93,6 +94,22 @@
                     select.append($('<option></option>').val(empresa.id).text(empresa.nombre));
                 });
             });
+
+            // Mostrar/ocultar empresa según rol
+            $('#Rol').on('change', function() {
+                var rol = parseInt($(this).val());
+                if (rol === 1) { // Administrador
+                    $('#empresaGroup').show();
+                    $('#EmpresaId').attr('required', true);
+                } else {
+                    $('#empresaGroup').hide();
+                    $('#EmpresaId').removeAttr('required');
+                    $('#EmpresaId').val('');
+                }
+            });
+
+            // Trigger al cargar por si el valor ya está seleccionado
+            $('#Rol').trigger('change');
 
             $('#crearUsuarioForm').on('submit', function (e) {
                 e.preventDefault();  
@@ -106,12 +123,23 @@
                     return;
                 }
 
+                var rol = parseInt($('#Rol').val());
+                var empresaId = $('#EmpresaId').val();
+                if (rol === 1 && (!empresaId || empresaId === '')) {
+                    Swal.fire({
+                        title: 'Error',
+                        text: 'Debe seleccionar una empresa para el Administrador',
+                        icon: 'error'
+                    });
+                    return;
+                }
+
                 const usuario = {
                     nombre: $('#Nombre').val(),
                     correo: $('#Correo').val(),
-                    rol: parseInt($('#Rol').val()),
+                    rol: rol,
                     clave: $('#Clave').val(),
-                    empresaId: parseInt($('#EmpresaId').val())
+                    empresaId: empresaId ? parseInt(empresaId) : null
                 };
 
                 $.ajax({

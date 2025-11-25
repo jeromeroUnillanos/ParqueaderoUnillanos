@@ -1,3 +1,4 @@
+using Microsoft.EntityFrameworkCore;
 using Parqueadero.Models;
 using Parqueadero.Repositories.Interfaces;
 
@@ -14,4 +15,7 @@ public class ZonaRepositorio : GenericoRepositorio<Zona>, IZonaRepositorio
 
     public IQueryable<Zona> ObtenerTodosPorTipoVehiculoYPiso(TipoVehiculo tipoVehiculo, int pisoId) 
         => Entities.Where(z => z.TipoVehiculo == tipoVehiculo && z.PisoId == pisoId);
+
+    public IQueryable<Zona> ObtenerZonasPorPiso(int pisoId) 
+        => Entities.Include(z => z.Piso).Where(z => z.PisoId == pisoId);
 }

@@ -23,6 +23,7 @@
                         <tr>
                             <th>Nombre</th>
                             <th>Dirección</th>
+                            <th>Ocupación</th>
                             @if (User.IsInRole("SuperUsuario")) {
                                 <th>Empresa</th>
                             }
@@ -35,7 +36,119 @@
     </div>
 </div>
 
+
+<!-- Modal para gestión de pisos y zonas -->
+<div class="modal fade" id="modalPisos" tabindex="-1" aria-labelledby="modalPisosLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="modalPisosLabel">Gestión de Pisos y Zonas</h5>
+                <div class="d-flex gap-2">
+                    <button type="button" class="btn btn-sm btn-primary" id="btnAgregarPiso" onclick="eventButtonAgregarPiso(event)">
+                        <i class="fas fa-plus"></i> Agregar Piso
+                    </button>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+            </div>
+            <div class="modal-body">
+                <ul id="pisos" class="list-group"></ul>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
 @await Html.PartialAsync("Zonas")
+
+<!-- Modal para agregar Zonas -->
+<div class="modal fade" id="modalZonas" tabindex="-1" aria-labelledby="modalZonasLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="modalZonasLabel">Agregar Zona</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+            </div>
+            <div class="modal-body">
+                <form id="formAgregarZona">
+                    <input type="hidden" id="" />
+                    <div class="mb-3">
+                        <label for="codigo" class="form-label">Código</label>
+                        <input type="text" class="form-control" id="codigo" name="codigo" />
+                    </div>
+                    <div class="mb-3">
+                        <label for="nombre" class="form-label">Nombre</label>
+                        <input type="text" class="form-control" id="nombre" name="nombre" />
+                    </div>
+                    <div class="mb-3">
+                        <label for="tipoVehiculo" class="form-label">Tipo de vehículo</label>
+                        <select id="tipoVehiculo" class="form-select">
+                            <option value="0">Moto</option>
+                            <option value="1">Auto</option>
+                            <option value="2">Camioneta</option>
+                            <option value="3">Camión</option>
+                        </select>
+                    </div>
+                    <div class="d-flex justify-content-end">
+                        <button type="button" class="btn btn-secondary me-2" data-bs-dismiss="modal">Cancelar</button>
+                        <button type="submit" class="btn btn-primary">Agregar Zona</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal para editar Zona -->
+<div class="modal fade" id="modalEditarZona" tabindex="-1" aria-labelledby="modalEditarZonaLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="modalEditarZonaLabel">Editar Zona</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+            </div>
+            <div class="modal-body">
+                <form id="formEditarZona">
+                    <input type="hidden" id="editarZonaId" />
+                    <input type="hidden" id="editarPisoId" />
+                    <div class="mb-3">
+                        <label for="editarCodigo" class="form-label">Código</label>
+                        <input type="text" class="form-control" id="editarCodigo" name="editarCodigo" />
+                    </div>
+                    <div class="mb-3">
+                        <label for="editarNombre" class="form-label">Nombre</label>
+                        <input type="text" class="form-control" id="editarNombre" name="editarNombre" />
+                    </div>
+                    <div class="mb-3">
+                        <label for="editarTipoVehiculo" class="form-label">Tipo de vehículo</label>
+                        <select id="editarTipoVehiculo" class="form-select">
+                            <option value="0">Moto</option>
+                            <option value="1">Auto</option>
+                            <option value="2">Camioneta</option>
+                            <option value="3">Camión</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label for="editarEstado" class="form-label">Estado</label>
+                        <select id="editarEstado" class="form-select">
+                            <option value="0">Libre</option>
+                            <option value="1">Ocupada</option>
+                            <option value="2">Reservada</option>
+                        </select>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                        <button type="button" id="btnEliminarZona" class="btn btn-danger">Eliminar Zona</button>
+                        <div>
+                            <button type="button" class="btn btn-secondary me-2" data-bs-dismiss="modal">Cancelar</button>
+                            <button type="submit" class="btn btn-primary">Guardar</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
 
 @section Scripts {
     <script>
@@ -56,6 +169,8 @@
         function eventButtonPisosZonas(event) {
             let button = $(event.target);
             parqueaderoId = $(button).closest('button').data('parqueadero-id');
+            // Expose selected parqueadero id globally so partial views/scripts can access it
+            window.currentParqueaderoId = parqueaderoId;
             cargarPisos();
         }
 
@@ -128,6 +243,12 @@
             }).fail(function(error) {
                 console.error('Error cargando pisos:', error);
                 listaPisos.html('<li class="list-group-item text-danger">Error al cargar los pisos</li>');
+                Swal.fire({
+                    title: 'Error',
+                    text: 'No se pudieron cargar los pisos. Intente recargar la página o contacte al administrador.',
+                    icon: 'error'
+                });
+                closeModalAndBackdrop('modalPisos');
             });
         }
 
@@ -164,9 +285,13 @@
                 contentType: 'application/json',
                 data: JSON.stringify(formData),
                 success: function(response) {
-                    $('#modalEditarZona').modal('hide');
+                    const editarEl = document.getElementById('modalEditarZona');
+                    const instanciaEditar = bootstrap.Modal.getInstance(editarEl) || new bootstrap.Modal(editarEl);
+                    instanciaEditar.hide();
                     cargarPisos();
-                    $("#modalPisos").modal('show');
+                    const pisosEl = document.getElementById('modalPisos');
+                    const instanciaPisos = bootstrap.Modal.getInstance(pisosEl) || new bootstrap.Modal(pisosEl);
+                    instanciaPisos.show();
                 },
                 error: function(error) {
                     console.error('Error al actualizar la zona:', error);
@@ -192,9 +317,13 @@
                         url: `/api/Zonas/${zonaId}`,
                         type: 'DELETE',
                         success: function(response) {
-                            $('#modalEditarZona').modal('hide');
+                            const editarEl = document.getElementById('modalEditarZona');
+                            const instanciaEditar = bootstrap.Modal.getInstance(editarEl) || new bootstrap.Modal(editarEl);
+                            instanciaEditar.hide();
                             cargarPisos();
-                            $("#modalPisos").modal('show');
+                            const pisosEl = document.getElementById('modalPisos');
+                            const instanciaPisos = bootstrap.Modal.getInstance(pisosEl) || new bootstrap.Modal(pisosEl);
+                            instanciaPisos.show();
                         },
                         error: function(error) {
                             console.error('Error al eliminar la zona:', error);
@@ -255,9 +384,19 @@
                 contentType: 'application/json',
                 data: JSON.stringify(zonaData),
                 success: function(data) {
-                    $('#modalZonas').modal('hide');
+                    // Close modalZonas safely using Bootstrap 5 API
+                    const modalZonasEl = document.getElementById('modalZonas');
+                    if (modalZonasEl) {
+                        const instZ = bootstrap.Modal.getInstance(modalZonasEl) || new bootstrap.Modal(modalZonasEl);
+                        instZ.hide();
+                    }
                     cargarPisos();
-                    $("#modalPisos").modal('show');
+                    // Show modalPisos safely using Bootstrap 5 API
+                    const modalPisosEl = document.getElementById('modalPisos');
+                    if (modalPisosEl) {
+                        const instP = bootstrap.Modal.getInstance(modalPisosEl) || new bootstrap.Modal(modalPisosEl);
+                        instP.show();
+                    }
                 },
                 error: function(xhr, status, error) {
                     console.error('Error:', error);
@@ -285,11 +424,12 @@
             var isSuperUsuario = @Json.Serialize(User.IsInRole("SuperUsuario"));
             var columns = [
                 { data: 'nombre' },
-                { data: 'direccion' }
+                { data: 'direccion' },
+                { data: null, orderable: false, searchable: false, defaultContent: '', title: 'Ocupación', render: function() { return '<div class="ocupacion-cell">—</div>'; } }
             ];
 
             if (isSuperUsuario) {
-                columns.push({ data: 'empresa.nombre' });
+                columns.push({ data: 'empresa.nombre', defaultContent: '' });
             }
 
             columns.push({
@@ -322,6 +462,40 @@
                 }
             });
 
+            // After table draw, fetch ocupacion for visible parqueaderos and fill the ocupacion-cell
+            $('#parqueaderosTable').on('draw.dt', function () {
+                const table = $('#parqueaderosTable').DataTable();
+                const rows = table.rows({ page: 'current' }).nodes();
+                $(rows).each(function () {
+                    const row = this;
+                    const data = table.row(row).data();
+                    if (!data || !data.id) return;
+                    const cell = $(row).find('.ocupacion-cell');
+                    // show loading
+                    cell.html('<span class="text-muted">cargando...</span>');
+                    fetch(`/api/parqueaderos/${data.id}/ocupacion`)
+                        .then(r => {
+                            if (!r.ok) throw new Error('no data');
+                            return r.json();
+                        })
+                        .then(json => {
+                            const o = json.Ocupados ?? 0;
+                            const rsv = json.Reservados ?? 0;
+                            const d = json.Disponibles ?? 0;
+                            // small badges
+                            const html = `<span class="badge bg-danger">O ${o}</span> <span class="badge bg-primary">R ${rsv}</span> <span class="badge bg-success">D ${d}</span>`;
+                            cell.html(html);
+                        })
+                        .catch(() => {
+                            cell.html('<span class="text-muted">—</span>');
+                        });
+                });
+            });
+
+            const zonasEl = document.getElementById('modalZonas');
+            const instanciaZonas = bootstrap.Modal.getInstance(zonasEl) || new bootstrap.Modal(zonasEl);
+            instanciaZonas.hide();
+
             $(document).on('click', '.btn-eliminar-piso', function() {
                 const pisoId = $(this).data('piso-id');
                 const pisoNumero = $(this).closest('li').find('span:first').text().replace('Piso ', '');
@@ -353,5 +527,46 @@
                 });
             });
         });
+
+        // Ensure backdrop is always removed after any modal is hidden
+        $(document).on('hidden.bs.modal', '.modal', function () {
+            $('.modal-backdrop').remove();
+            $('body').removeClass('modal-open');
+            $('body').css('padding-right', '');
+        });
+
+        // Before any modal is hidden, blur focused element inside it to avoid aria-hidden focus warnings
+        $(document).on('hide.bs.modal', '.modal', function (e) {
+            try {
+                const modalEl = e.target;
+                if (modalEl && document.activeElement && modalEl.contains(document.activeElement)) {
+                    document.activeElement.blur();
+                }
+            } catch (err) {
+                // ignore
+            }
+        });
+
+        // Utility to always close modal and remove backdrop
+        function closeModalAndBackdrop(modalId) {
+            const modalEl = document.getElementById(modalId);
+            if (modalEl) {
+                const instance = bootstrap.Modal.getInstance(modalEl) || new bootstrap.Modal(modalEl);
+                instance.hide();
+            }
+            // Remove any lingering backdrops
+            $('.modal-backdrop').remove();
+            $('body').removeClass('modal-open');
+            $('body').css('padding-right', '');
+        }
+
+        // Fallback: Remove lingering modal backdrops and reset body state on any click outside modal
+        $(document).on('click', function (e) {
+            if (!$(e.target).closest('.modal').length) {
+                $('.modal-backdrop').remove();
+                $('body').removeClass('modal-open');
+                $('body').css('padding-right', '');
+            }
+        });
     </script>
-} 
+}
